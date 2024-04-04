@@ -1,9 +1,10 @@
+local function load_opts(plugin_name)
+  return require('configs.' .. plugin_name)
+end
+
 return {
-  {
-    'stevearc/conform.nvim',
-    -- event = 'BufWritePre', -- uncomment for format on save
-    opts = require('configs.conform'),
-  },
+  -- Lightweight yet powerful formatter plugin for Neovim
+  { 'stevearc/conform.nvim', event = 'BufWritePre', opts = load_opts('conform') },
 
   -- These are some examples, uncomment them if you want to see them work!
   {
