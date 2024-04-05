@@ -1,6 +1,6 @@
 require('nvchad.options')
 
--- add yours here!
+local o = vim.o
 
--- local o = vim.o
--- o.cursorlineopt ='both' -- to enable cursorline!
+o.clipboard = '' -- Disable sync with system clipboard since it only creates chaos
+o.cursorlineopt = 'both' -- Enable cursorline and cursorcolumn
