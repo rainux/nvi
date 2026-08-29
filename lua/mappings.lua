@@ -31,3 +31,17 @@ map('i', '<S-Insert>', '<C-R>+')
 map('c', '<C-V>', '<C-R>+')
 map('c', '<S-Insert>', '<C-R>+')
 --  --------------------------------------------------------------------------------------------------------------- }}}1
+
+-- Diff mode key mappings  ---------------------------------------------------------------------------------------- {{{1
+--
+-- <C-J/K>   Move cursor between diff chunks or windows
+map('n', '<C-J>', function()
+  local keys = vim.wo.diff and ']c' or '<C-W>j'
+  vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes(keys, true, false, true), 'n', false)
+end, { silent = true })
+
+map('n', '<C-K>', function()
+  local keys = vim.wo.diff and '[c' or '<C-W>k'
+  vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes(keys, true, false, true), 'n', false)
+end, { silent = true })
+--  --------------------------------------------------------------------------------------------------------------- }}}1
