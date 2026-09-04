@@ -1,10 +1,10 @@
 local function load_opts(plugin_name)
-  return require('configs.' .. plugin_name)
+  return require('config.' .. plugin_name)
 end
 
 local function load_config(plugin_name)
   return function()
-    require('configs.' .. plugin_name)
+    require('config.' .. plugin_name)
   end
 end
 
@@ -22,7 +22,7 @@ return {
   {
     'neovim/nvim-lspconfig',
     config = function()
-      require('configs.lspconfig')
+      require('config.lspconfig')
     end,
   },
 
