@@ -1,11 +1,7 @@
-local function load_opts(plugin_name)
-  return require('config.' .. plugin_name)
-end
+local function load_opts(plugin_name) return require('config.' .. plugin_name) end
 
 local function load_config(plugin_name)
-  return function()
-    require('config.' .. plugin_name)
-  end
+  return function() require('config.' .. plugin_name) end
 end
 
 return {
@@ -21,9 +17,7 @@ return {
   -- These are some examples, uncomment them if you want to see them work!
   {
     'neovim/nvim-lspconfig',
-    config = function()
-      require('config.lspconfig')
-    end,
+    config = function() require('config.lspconfig') end,
   },
 
   -- test new blink

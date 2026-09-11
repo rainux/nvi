@@ -32,6 +32,4 @@ dofile(vim.g.base46_cache .. 'statusline')
 require('config.options')
 require('config.autocmds')
 
-vim.schedule(function()
-  require('config.keymaps')
-end)
+vim.schedule(function() require('config.keymaps') end)
